@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: beige;
+    overflow-x: hidden;
+    width: 100%;
+}
+header{
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 7px;
+}
+header #logo{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+#menu{
+    display: none;
+    align-items: start;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+    position: fixed;
+    width: 250px;
+    top: 0;
+    z-index: 1;
+    padding: 1.5rem;
+    left: 190px;
+    transition: 200ms;
+    height: auto;
+    box-shadow: 2px 2px 5px hsl(0, 7%, 71%);
+}
+#open-menu-mobile-img {
+    cursor: pointer;
+}
+#close-menu-icon{
+    cursor: pointer;
+    margin: 0 0 0 70%;
+}
+ul li{
+    list-style: none;
+    cursor: pointer;
+    margin-bottom: 2rem;
+}
+ul li a:hover{
+    color: hsl(0, 2%, 25%);
+}
+ul li a{
+    text-decoration: none;
+    color: hsl(0, 2%, 55%);
+    font-size: 14px;
+}
+ul li ul{
+    display: none;
+    position: relative;
+    left: 20px;
+}
+ul li ul li{
+    width: 100%;
+} 
+ul li ul li:first-child{
+    padding-top: 20px;
+}
+ul li:hover > ul {
+    display: initial;
+}
+
+#video{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+   box-shadow: 1px 1px 5px hsl(0, 2%, 55%);
+}
+#video video{
+    object-fit: cover;
+    max-width: 100%;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    opacity: 0.5;
+}
+#cert{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+#cert .cert-div{
+    margin: 20px 30px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+}
+.cert-div p{
+    font-size: 10px;
+}
+.cert-div i{
+    font-size: 20px;
+}
+hr{
+   background-color: hsl(0, 1%, 43%);
+   border: none;
+   height: 1px;
+   width: 90%;
+   margin: 0 auto 20px;
+}
+#description{
+   margin: 0 20px 30px;
+    display: flex;
+}
+#description .desc-text{
+    padding: 0 20px;
+}
+.desc-text p{
+    font-size: 14px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    color: hsl(0, 1%, 43%);
+}
+.desc-text button{
+    padding: 5px 30px;
+    border: 1px solid hsl(0, 1%, 26%);
+    border-radius: 15px;
+    background: none;
+    margin-top: 20px;
+}
+.desc-text button:hover{
+    background: black;
+    color: white;
+}
+.desc-img img{
+    position: relative;
+    top: 70px;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+}
+#img-gallery{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 30px 10px;
+}
+#img-gallery .gallery{
+    display: flex;
+    width: 100%;
+    overflow-x: scroll;
+}
+.gallery div{
+    display: grid;
+    grid-template-columns: auto auto;
+    width: 100%;
+    grid-gap: 10px;
+    padding: 10px;
+    flex: none;
+}
+.gallery img{
+    width: 100%;
+    filter: grayscale(100%);
+    transition: transform 0.5s;
+}
+.gallery img:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+    filter: grayscale(0);
+}
+.gallery::-webkit-scrollbar{
+    display: none;
+}
+#left-arrow , #right-arrow{
+    font-size: 40px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: hsl(0, 1%, 70%);
+    margin: 0 5px;
+}
+#korOil{
+    aspect-ratio: 0.61;
+}
+#engagementSection{
+    margin: 20px;
+}
+#engagementSection h2{
+    font-size: 30px;
+    padding-bottom: 30px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: auto auto;
+    width: 100%;
+    gap: 30px;
+}
+.cards div{
+   font-size: 15px;
+}
+.cards span{
+    font-size: 17px;
+    font-weight: 700;
+}
+.cards p{
+    padding-top: 10px;
+}
+#card-hr{
+   border: none;
+   height: 1px;
+   width: 20%;
+   margin: 0 0 20px;
+}
+.google img{
+    width: 100px;
+    margin-left: -8px;
+}
+.kfc-card img{
+    width: 100px;
+    margin: 10px -10px;
+}
+.shein-card img{
+    width: 100px;
+    margin: 0 -20px -20px;
+}
+#video2 {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+   box-shadow: 1px 1px 5px hsl(0, 2%, 55%);
+}
+#video2 video{
+    object-fit: cover;
+    max-width: 100%;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    opacity: 0.5;
+}

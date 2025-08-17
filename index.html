@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link href='https://cdn.boxicons.com/fonts/brands/boxicons-brands.min.css' rel='stylesheet'>
+</head>
+<body>
+  <header>
+    <div class="header">
+    <img src="Images/1755025664344.png" alt="De-cheson logo" id="logo">
+    <img src="Images/icon-menu.svg" alt="hamburger menu" id="open-menu-mobile-img" onclick="showSidebar()">
+    </div>
+    <div id="menu">
+        <img src="Images/icon-close-menu.svg" alt="close menu" id="close-menu-icon" onclick="hideSidebar()">
+    <nav>
+        <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">ABOUT</a></li>
+            <li id="menu-product"><a href="#">PRODUCT <i class='bx  bx-chevron-down'  ></i> </a>
+                <ul id="dropdown-1">
+                    <li><a href="#">LOTIONS</a></li>
+                    <li><a href="#">CREAMS</a></li>
+                    <li><a href="#">SERUMS</a></li>
+                    <li><a href="#">MORE</a></li>
+                </ul>
+            </li>
+            <li><a href="#">CAREERS</a></li>
+            <li id="menu-company"><a href="#">COMPANY <i class='bx  bx-chevron-down'  ></i> </a>
+                <ul id="dropdown-2">
+                    <li><a href="#">HISTORY</a></li>
+                    <li><a href="#">OUR TEAM</a></li>
+                    <li><a href="#">BLOG</a></li>
+                </ul>
+            </li>
+            <li><a href="#">CONTACT</a></li>
+        </ul>
+    </nav>
+    </div>
+  </header>
+  <main>
+    <section id="video">
+        <video autoplay muted loop>
+            <source src="Videos/vid1.mp4">
+        </video>
+    </section>
+    <section id="cert">
+        <div class="cert-div">
+        <i class='bx  bx-globe'  ></i> 
+       <p>COSMETOLOGY <br> COMPANY OF THE YEAR</p>
+       </div>
+       <div class="cert-div">
+        <i class='bx  bx-medal-alt-2'  ></i> 
+        <p>INCLUSIVE <br> BRAND OF THE YEAR</p>
+       </div>
+       <div class="cert-div">
+        <i class='bx  bx-trophy-star'  ></i> 
+        <p>BEAUTY BRAND <br> OF THE YEAR</p>
+       </div>
+    </section>
+    <hr>
+    <section id="description">
+        <div class="desc-text">
+        <p>The Ordinary is a skincare brand that has revolutionized the beauty industry with its focus on "clinical formulations with integrity." It's best known for its minimalist, no-frills approach to skincare, offering high-quality, single-ingredient products at remarkably affordable prices.</p>
+        <button>SEE MORE</button>
+        </div>
+        <div class="desc-img"><img src="Images/J.png" alt="logo"></div>
+    </section>
+    <section id="img-gallery">
+         <button id="left-arrow">&leftarrow;</button>
+      <div class="gallery">
+        <div>
+            <img src="Images/1755025566809.jpg" alt="ordinary serum">
+            <img id="korOil"src="Images/1755025664279.jpg" alt="kor oil">
+        </div>
+        <div>
+            <img id="korOil" src="Images/1755025664300.jpg" alt="vaseline">
+            <img id="korOil" src="Images/Premium aesthetic perfume mockup _ Perfume bottle design Perfume bottles Perfume design.jpg" alt="mock bottle">
+        </div>
+        <div>
+            <img src="Images/1755293479609.jpg" alt="bakina" id="korOil">
+            <img src="Images/1755293479659.jpg" alt="oil" id="korOil">
+        </div>
+      </div>
+       <button id="right-arrow">&rightarrow;</button>
+    </section>
+    <hr>
+    <section id="engagementSection">
+        <h2>FEATURED ENGAGEMENTS</h2>
+        <div class="cards">
+            <div class="google">
+                <img src="Images/download-removebg-preview.png" alt="google">
+                <hr id="card-hr">
+                <span>Google</span>
+                <p>Google's innovations have significantly impacted how people access information, communicate, and interact with technology. </p>
+            </div>
+            <div class="kfc-card">
+                <img src="Images/kfc-removebg-preview.png" alt="">
+                <hr id="card-hr">
+                <span>KFC</span>
+                <p>KFC (Kentucky Fried Chicken) is a global fast-food chain specializing in fried chicken</p>
+           </div>
+            <div class="shein-card">
+                <img src="Images/1755293479527-removebg-preview.png" alt="">
+                <hr id="card-hr">
+                <span>SHEIN</span>
+                <p>KFC (Kentucky Fried Chicken) is a global fast-food chain specializing in fried chicken</p>
+            </div>
+            <div class="shein-card">
+                <img src="Images/1755293479527-removebg-preview.png" alt="">
+                <hr id="card-hr">
+                <span>SHEIN</span>
+                <p>KFC (Kentucky Fried Chicken) is a global fast-food chain specializing in fried chicken</p>
+            </div>
+        </div>
+    </section>
+     <hr>
+     <section id="video2">
+        <video autoplay loop muted>
+            <source src="Videos/vid2.mp4">
+        </video>
+     </section>
+     
+  <script src="index.js"></script>
+</body>
+</html>
