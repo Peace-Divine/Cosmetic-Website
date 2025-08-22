@@ -245,3 +245,94 @@ hr{
     position: absolute;
     opacity: 0.5;
 }
+#footer{
+    margin: 20px;
+    border-top: 2px solid hsl(60, 5%, 57%) ;
+}
+#footer-section{
+    margin-bottom: 30px;
+}
+#footer-section h2{
+    padding: 20px 0;
+}
+#footer-section p{
+    line-height: 1.5;
+}
+#footer-section p a{
+    color: hsl(0, 45%, 67%);
+}
+#footer-section p a:hover{
+    color: rgb(195, 96, 96);
+}
+.alt{
+    margin: 20px 0;
+    font-size: 18px;
+}
+.alt dl{
+    display: flex;
+    margin-bottom: 20px;
+}
+.alt dl dt{
+    color: hsl(0, 1%, 17%);
+    margin-right: 40px;
+}
+.alt dl dd{
+    color: hsl(0, 1%, 40%);
+}
+.icons{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#three, #four{
+    margin: 30px 20px;
+}
+#three h3, #four h3{
+    font-size: 30px;
+    padding-bottom: 30px;
+}
+#three p, #four p{
+    line-height: 1.5;
+}
+.features{
+    margin-top: 20px;
+}
+.features img{
+    width: 95%;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+.inner h4{
+    padding-bottom: 20px;
+    color: hsl(60, 5%, 27%);
+}
+.inner p{
+    padding-bottom: 20px;
+    border-bottom: 2px solid hsl(60, 5%, 57%);
+    margin-bottom: 50px;
+    color: rgb(189, 184, 184);
+}
+.container form div{
+    display: flex;
+    flex-direction: column;
+}
+.container form div input, textarea{
+   margin-bottom: 20px;
+   border-radius: 5px;
+   border: solid 2px #e4e4e4;
+   background: none;
+   padding: 1em;
+}
+.container form div input#name{
+    margin-top: 20px;
+}
+.container form div input[type="submit"]{
+    color: white;
+    border: none;
+    background:hsl(60, 5%, 57%) ;
+}
+.container form div input[type="submit"]:hover{
+    background: none;
+    border: solid 2px #e4e4e4;
+    color: black;
+}
